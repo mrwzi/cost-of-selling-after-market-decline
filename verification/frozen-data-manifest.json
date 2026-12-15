@@ -1,0 +1,23 @@
+{
+  "XIC.TO": {
+    "file": "XIC_TO.csv",
+    "sha256": "0f6396399520eb70a16c5ed41b0ba04c143d3fab6e4bd9d21bf06f3632f9be5d",
+    "bytes": 343001,
+    "cutoff_exclusive": "2026-12-05",
+    "note": "Raw download snapshot; check fund distributions, splits, missing prices."
+  },
+  "VFV.TO": {
+    "file": "VFV_TO.csv",
+    "sha256": "f9acd40ddc58899f572a075977ac18fc8bffcb3542754b11d2b107170628e4b5",
+    "bytes": 182830,
+    "cutoff_exclusive": "2026-12-05",
+    "note": "Raw download snapshot; check fund distributions, splits, missing prices."
+  },
+  "XEQT.TO": {
+    "file": "XEQT_TO.csv",
+    "sha256": "53b058dd47d587b1456c2a634813e984c790b7f0ed9336de45a26b6cbd3d73c2",
+    "bytes": 96169,
+    "cutoff_exclusive": "2026-12-05",
+    "note": "Raw download snapshot; check fund distributions, splits, missing prices."
+  }
+}

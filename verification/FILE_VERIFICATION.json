@@ -1,0 +1,54 @@
+{
+  "data_dir": "<local_path_redacted>",
+  "all_present": true,
+  "all_original_hashes_match": false,
+  "valid_data": true,
+  "funds": {
+    "XIC": {
+      "file": "XIC_TO.csv",
+      "expected_sha256": "0f6396399520eb70a16c5ed41b0ba04c143d3fab6e4bd9d21bf06f3632f9be5d",
+      "expected_bytes": 343001,
+      "present": true,
+      "actual_sha256": "4e578ef2ad411c370ec5db68be2278ddd69a997e2fec22120e7fa9c8f8152a70",
+      "actual_bytes": 343249,
+      "original_hash_matches": false,
+      "valid": true,
+      "rows": 6476,
+      "first": "2001-02-22",
+      "last": "2026-12-04",
+      "dividend_rows": 103,
+      "adjusted_different_from_close_rows": 6425
+    },
+    "VFV": {
+      "file": "VFV_TO.csv",
+      "expected_sha256": "f9acd40ddc58899f572a075977ac18fc8bffcb3542754b11d2b107170628e4b5",
+      "expected_bytes": 182830,
+      "present": true,
+      "actual_sha256": "b48076b1b37d778c1fe497b0aff993438385d5ba95e0f17110e8cc54659cc301",
+      "actual_bytes": 182997,
+      "original_hash_matches": false,
+      "valid": true,
+      "rows": 3532,
+      "first": "2012-11-08",
+      "last": "2026-12-04",
+      "dividend_rows": 55,
+      "adjusted_different_from_close_rows": 3483
+    },
+    "XEQT": {
+      "file": "XEQT_TO.csv",
+      "expected_sha256": "53b058dd47d587b1456c2a634813e984c790b7f0ed9336de45a26b6cbd3d73c2",
+      "expected_bytes": 96169,
+      "present": true,
+      "actual_sha256": "3d506dc5e3d5fa8d3bffdd3c3342bd0c8d51408aeab4bdcc2284a4ff7af6650b",
+      "actual_bytes": 96271,
+      "original_hash_matches": false,
+      "valid": true,
+      "rows": 1836,
+      "first": "2019-08-14",
+      "last": "2026-12-04",
+      "dividend_rows": 29,
+      "adjusted_different_from_close_rows": 1785
+    }
+  },
+  "status": "NEW_VENDOR_VINTAGE"
+}
