@@ -1,0 +1,274 @@
+{
+  "kind": "FRESH_MARKET_DATA_ANALYSIS_NOT_ORIGINAL_SNAPSHOT_CERTIFICATION",
+  "date_utc": "2026-12-14T21:58:26.050257+00:00",
+  "input_verification": {
+    "data_dir": "<local_path_redacted>",
+    "all_present": true,
+    "all_original_hashes_match": false,
+    "valid_data": true,
+    "funds": {
+      "XIC": {
+        "file": "XIC_TO.csv",
+        "expected_sha256": "0f6396399520eb70a16c5ed41b0ba04c143d3fab6e4bd9d21bf06f3632f9be5d",
+        "expected_bytes": 343001,
+        "present": true,
+        "actual_sha256": "4e578ef2ad411c370ec5db68be2278ddd69a997e2fec22120e7fa9c8f8152a70",
+        "actual_bytes": 343249,
+        "original_hash_matches": false,
+        "valid": true,
+        "rows": 6476,
+        "first": "2001-02-22",
+        "last": "2026-12-04",
+        "dividend_rows": 103,
+        "adjusted_different_from_close_rows": 6425
+      },
+      "VFV": {
+        "file": "VFV_TO.csv",
+        "expected_sha256": "f9acd40ddc58899f572a075977ac18fc8bffcb3542754b11d2b107170628e4b5",
+        "expected_bytes": 182830,
+        "present": true,
+        "actual_sha256": "b48076b1b37d778c1fe497b0aff993438385d5ba95e0f17110e8cc54659cc301",
+        "actual_bytes": 182997,
+        "original_hash_matches": false,
+        "valid": true,
+        "rows": 3532,
+        "first": "2012-11-08",
+        "last": "2026-12-04",
+        "dividend_rows": 55,
+        "adjusted_different_from_close_rows": 3483
+      },
+      "XEQT": {
+        "file": "XEQT_TO.csv",
+        "expected_sha256": "53b058dd47d587b1456c2a634813e984c790b7f0ed9336de45a26b6cbd3d73c2",
+        "expected_bytes": 96169,
+        "present": true,
+        "actual_sha256": "3d506dc5e3d5fa8d3bffdd3c3342bd0c8d51408aeab4bdcc2284a4ff7af6650b",
+        "actual_bytes": 96271,
+        "original_hash_matches": false,
+        "valid": true,
+        "rows": 1836,
+        "first": "2019-08-14",
+        "last": "2026-12-04",
+        "dividend_rows": 29,
+        "adjusted_different_from_close_rows": 1785
+      }
+    },
+    "status": "NEW_VENDOR_VINTAGE"
+  },
+  "primary": [
+    {
+      "fund": "XIC",
+      "years": 5,
+      "windows": 251,
+      "windows_with_sale": 215,
+      "win_windows": 45,
+      "median_delta_cad": -994.2439642992758,
+      "reference_original_median_delta_cad": -994.2361437905129,
+      "reference_original_window_count": 251,
+      "difference_vs_original_median_cad": -0.007820508762961254
+    },
+    {
+      "fund": "XIC",
+      "years": 10,
+      "windows": 191,
+      "windows_with_sale": 191,
+      "win_windows": 60,
+      "median_delta_cad": -9396.183453119556,
+      "reference_original_median_delta_cad": -9396.167173737107,
+      "reference_original_window_count": 191,
+      "difference_vs_original_median_cad": -0.01627938244928373
+    },
+    {
+      "fund": "VFV",
+      "years": 5,
+      "windows": 110,
+      "windows_with_sale": 81,
+      "win_windows": 1,
+      "median_delta_cad": -2653.2965223992414,
+      "reference_original_median_delta_cad": -2653.2915207591323,
+      "reference_original_window_count": 110,
+      "difference_vs_original_median_cad": -0.005001640109185246
+    },
+    {
+      "fund": "VFV",
+      "years": 10,
+      "windows": 50,
+      "windows_with_sale": 50,
+      "win_windows": 0,
+      "median_delta_cad": -16926.34197416946,
+      "reference_original_median_delta_cad": -16926.32295421954,
+      "reference_original_window_count": 50,
+      "difference_vs_original_median_cad": -0.01901994991931133
+    },
+    {
+      "fund": "XEQT",
+      "years": 5,
+      "windows": 29,
+      "windows_with_sale": 8,
+      "win_windows": 0,
+      "median_delta_cad": 0.0,
+      "reference_original_median_delta_cad": 0.0,
+      "reference_original_window_count": 29,
+      "difference_vs_original_median_cad": 0.0
+    }
+  ],
+  "cash_buffer_interest": [
+    {
+      "fund": "XIC",
+      "years": 5,
+      "cash_rate": 0,
+      "windows": 251,
+      "median_dip_minus_no_cad": 490.4378158799991,
+      "median_no_dd": 0.18872109650551583,
+      "median_dip_dd": 0.20532593053808768,
+      "original_zero_interest_median_dip_minus_no_cad": 490.4365796899983
+    },
+    {
+      "fund": "XIC",
+      "years": 5,
+      "cash_rate": 0.02,
+      "windows": 251,
+      "median_dip_minus_no_cad": 434.33210861000043,
+      "median_no_dd": 0.17919810807653624,
+      "median_dip_dd": 0.20197580735889908,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "XIC",
+      "years": 5,
+      "cash_rate": 0.04,
+      "windows": 251,
+      "median_dip_minus_no_cad": 359.0757299299985,
+      "median_no_dd": 0.16941327069975687,
+      "median_dip_dd": 0.19865597870478613,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "XIC",
+      "years": 10,
+      "cash_rate": 0,
+      "windows": 191,
+      "median_dip_minus_no_cad": 2984.0580928100026,
+      "median_no_dd": 0.2280160170139408,
+      "median_dip_dd": 0.2756239295896712,
+      "original_zero_interest_median_dip_minus_no_cad": 2984.047702689997
+    },
+    {
+      "fund": "XIC",
+      "years": 10,
+      "cash_rate": 0.02,
+      "windows": 191,
+      "median_dip_minus_no_cad": 2385.8067704999994,
+      "median_no_dd": 0.22711512550501023,
+      "median_dip_dd": 0.2750128854338405,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "XIC",
+      "years": 10,
+      "cash_rate": 0.04,
+      "windows": 191,
+      "median_dip_minus_no_cad": 1846.982094439998,
+      "median_no_dd": 0.22623237078973635,
+      "median_dip_dd": 0.2744114734875869,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "VFV",
+      "years": 5,
+      "cash_rate": 0,
+      "windows": 110,
+      "median_dip_minus_no_cad": 679.2218832399994,
+      "median_no_dd": 0.1683989379715301,
+      "median_dip_dd": 0.2074168535620302,
+      "original_zero_interest_median_dip_minus_no_cad": 679.2211245199996
+    },
+    {
+      "fund": "VFV",
+      "years": 5,
+      "cash_rate": 0.02,
+      "windows": 110,
+      "median_dip_minus_no_cad": 595.1497997199986,
+      "median_no_dd": 0.16759032389671413,
+      "median_dip_dd": 0.20684881144263545,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "VFV",
+      "years": 5,
+      "cash_rate": 0.04,
+      "windows": 110,
+      "median_dip_minus_no_cad": 514.3315078750002,
+      "median_no_dd": 0.1667945579696659,
+      "median_dip_dd": 0.2062895996047024,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "VFV",
+      "years": 10,
+      "cash_rate": 0,
+      "windows": 50,
+      "median_dip_minus_no_cad": 3887.014060639998,
+      "median_no_dd": 0.16885199727051314,
+      "median_dip_dd": 0.2074131321917178,
+      "original_zero_interest_median_dip_minus_no_cad": 3887.0128653050015
+    },
+    {
+      "fund": "VFV",
+      "years": 10,
+      "cash_rate": 0.02,
+      "windows": 50,
+      "median_dip_minus_no_cad": 3564.102159309994,
+      "median_no_dd": 0.16800071768431074,
+      "median_dip_dd": 0.20684480478779743,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "VFV",
+      "years": 10,
+      "cash_rate": 0.04,
+      "windows": 50,
+      "median_dip_minus_no_cad": 3211.5706148000027,
+      "median_no_dd": 0.16716249831571478,
+      "median_dip_dd": 0.2062853117786455,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "XEQT",
+      "years": 5,
+      "cash_rate": 0,
+      "windows": 29,
+      "median_dip_minus_no_cad": 816.7342902499986,
+      "median_no_dd": 0.11600070859361211,
+      "median_dip_dd": 0.12694057408658754,
+      "original_zero_interest_median_dip_minus_no_cad": 816.7345171099987
+    },
+    {
+      "fund": "XEQT",
+      "years": 5,
+      "cash_rate": 0.02,
+      "windows": 29,
+      "median_dip_minus_no_cad": 796.3786997899988,
+      "median_no_dd": 0.11244691781261285,
+      "median_dip_dd": 0.12402802449290573,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    },
+    {
+      "fund": "XEQT",
+      "years": 5,
+      "cash_rate": 0.04,
+      "windows": 29,
+      "median_dip_minus_no_cad": 774.6356005999987,
+      "median_no_dd": 0.10893397168589392,
+      "median_dip_dd": 0.12114887441232858,
+      "original_zero_interest_median_dip_minus_no_cad": null
+    }
+  ],
+  "limitations": [
+    "Adjusted close is a synthetic total-return proxy; not an executable trading quote.",
+    "Cash-buffer engine is a reconstructed, explicitly specified model, not the lost original implementation.",
+    "Rolling 5/10-year periods overlap and do not create independent statistical observations.",
+    "Cash-interest rates are hypothetical fixed annual yields, not recorded contemporaneous T-bill rates.",
+    "The study does not model actual investor behaviour or fees/taxes except where separately stated."
+  ]
+}
