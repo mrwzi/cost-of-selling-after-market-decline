@@ -1,0 +1,24 @@
+# Keep vendor-supplied historical price files private until redistribution rights are confirmed.
+**/original_inputs/*.csv
+**/fresh_inputs/**/*.csv
+XIC_TO.csv
+VFV_TO.csv
+XEQT_TO.csv
+*.env
+.env.*
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+
+
+
+
+
+
+
+
+
+
+
